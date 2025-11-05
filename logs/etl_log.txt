@@ -1,0 +1,189 @@
+[2025-11-03 16:27:18] INFO: === STARTING Main ETL Pipeline ===
+[2025-11-03 16:27:18] INFO: PHASE 1: EXTRACTION
+[2025-11-03 16:27:18] INFO: Searching for data files...
+[2025-11-03 16:27:18] INFO: Found 2 data file(s)
+[2025-11-03 16:27:18] INFO: Successfully read CSV: Week1_Sales.csv - 9 rows
+[2025-11-03 16:27:18] INFO: Successfully read CSV: Week2_Sales.csv - 9 rows
+[2025-11-03 16:27:18] INFO: Extraction complete: Combined 2 files into 18 rows
+[2025-11-03 16:27:18] INFO: PHASE 2: TRANSFORMATION
+[2025-11-03 16:27:18] INFO: Starting transformation of 18 rows...
+[2025-11-03 16:27:18] INFO: Standardizing column names...
+[2025-11-03 16:27:19] INFO: Renamed columns: {'Customer ID': 'customer_id', 'Cust_ID': 'customer_id', 'Transaction Date': 'transaction_date', 'Date': 'transaction_date', 'Sale_Amt': 'sales_amount', 'SalesAmount': 'sales_amount', 'Product Category': 'product_category'}
+[2025-11-03 16:27:19] INFO: Standardized text in column: City
+[2025-11-03 16:27:19] INFO: Standardized text in column: product_category
+[2025-11-03 16:27:19] INFO: Handling missing values...
+[2025-11-03 16:27:19] ERROR: Pipeline failed with error: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+[2025-11-03 16:34:17] INFO: === STARTING Main ETL Pipeline ===
+[2025-11-03 16:34:17] INFO: PHASE 1: EXTRACTION
+[2025-11-03 16:34:17] INFO: Searching for data files...
+[2025-11-03 16:34:17] INFO: Found 2 data file(s)
+[2025-11-03 16:34:17] INFO: Successfully read CSV: Week1_Sales.csv - 9 rows
+[2025-11-03 16:34:17] INFO: Successfully read CSV: Week2_Sales.csv - 9 rows
+[2025-11-03 16:34:17] INFO: Extraction complete: Combined 2 files into 18 rows
+[2025-11-03 16:34:17] INFO: PHASE 2: TRANSFORMATION
+[2025-11-03 16:34:17] INFO: Starting transformation of 18 rows...
+[2025-11-03 16:34:17] INFO: Step 1: Standardizing column names...
+[2025-11-03 16:34:17] INFO: Standardizing column names...
+[2025-11-03 16:34:17] INFO: Renamed 7 columns
+[2025-11-03 16:34:17] INFO: Step 2: Cleaning text data...
+[2025-11-03 16:34:17] INFO: Standardized text in column: City
+[2025-11-03 16:34:17] INFO: Standardized text in column: product_category
+[2025-11-03 16:34:17] INFO: Step 3: Handling missing values...
+[2025-11-03 16:34:17] INFO: Handling missing values...
+[2025-11-03 16:34:17] ERROR: Pipeline failed with error: cannot convert the series to <class 'int'>
+[2025-11-03 16:35:07] INFO: === STARTING Main ETL Pipeline ===
+[2025-11-03 16:35:07] INFO: PHASE 1: EXTRACTION
+[2025-11-03 16:35:07] INFO: Searching for data files...
+[2025-11-03 16:35:07] INFO: Found 2 data file(s)
+[2025-11-03 16:35:07] INFO: Successfully read CSV: Week1_Sales.csv - 9 rows
+[2025-11-03 16:35:07] INFO: Successfully read CSV: Week2_Sales.csv - 9 rows
+[2025-11-03 16:35:07] INFO: Extraction complete: Combined 2 files into 18 rows
+[2025-11-03 16:35:07] INFO: PHASE 2: TRANSFORMATION
+[2025-11-03 16:35:07] INFO: Starting transformation of 18 rows
+[2025-11-03 16:35:07] INFO: Applying Column standardization...
+[2025-11-03 16:35:07] INFO: Standardizing column names...
+[2025-11-03 16:35:07] INFO: Renamed 7 columns
+[2025-11-03 16:35:07] INFO: Applying Text cleaning...
+[2025-11-03 16:35:07] INFO: Cleaned City column
+[2025-11-03 16:35:07] INFO: Cleaned product_category column
+[2025-11-03 16:35:07] INFO: Applying Missing value handling...
+[2025-11-03 16:35:07] INFO: Handling missing values...
+[2025-11-03 16:35:07] ERROR: Transformation error: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+[2025-11-03 16:35:07] INFO: PHASE 3: LOADING
+[2025-11-03 16:35:07] INFO: Successfully saved data to: C:\Users\charlie\Desktop\jupyter\dataProjects\automated_etl_pipeline\output_data\cleaned_sales_data.csv
+[2025-11-03 16:35:07] INFO: Summary: 18 rows, 9 columns
+[2025-11-03 16:35:07] INFO: === Main ETL Pipeline COMPLETED SUCCESSFULLY ===
+[2025-11-03 17:15:10] INFO: === STARTING Main ETL Pipeline ===
+[2025-11-03 17:15:10] INFO: PHASE 1: EXTRACTION
+[2025-11-03 17:15:10] INFO: Searching for data files...
+[2025-11-03 17:15:10] INFO: Found 2 data file(s)
+[2025-11-03 17:15:10] INFO: Successfully read CSV: Week1_Sales.csv - 9 rows
+[2025-11-03 17:15:10] INFO: Successfully read CSV: Week2_Sales.csv - 9 rows
+[2025-11-03 17:15:10] INFO: Extraction complete: Combined 2 files into 18 rows
+[2025-11-03 17:15:10] INFO: PHASE 2: TRANSFORMATION
+[2025-11-03 17:15:10] INFO: Starting transformation of 18 rows
+[2025-11-03 17:15:10] INFO: Standardizing column names...
+[2025-11-03 17:15:10] INFO: Renamed columns: ['Customer ID', 'Cust_ID', 'Transaction Date', 'Date', 'Sale_Amt', 'SalesAmount', 'Product Category']
+[2025-11-03 17:15:10] INFO: Cleaned City column
+[2025-11-03 17:15:10] INFO: Cleaned product_category column
+[2025-11-03 17:15:10] INFO: Handling missing values...
+[2025-11-03 17:15:10] ERROR: Pipeline failed with error: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+[2025-11-03 17:16:20] INFO: === STARTING Main ETL Pipeline ===
+[2025-11-03 17:16:20] INFO: PHASE 1: EXTRACTION
+[2025-11-03 17:16:20] INFO: Searching for data files...
+[2025-11-03 17:16:20] INFO: Found 2 data file(s)
+[2025-11-03 17:16:20] INFO: Successfully read CSV: Week1_Sales.csv - 9 rows
+[2025-11-03 17:16:20] INFO: Successfully read CSV: Week2_Sales.csv - 9 rows
+[2025-11-03 17:16:20] INFO: Extraction complete: Combined 2 files into 18 rows
+[2025-11-03 17:16:20] INFO: PHASE 2: TRANSFORMATION
+[2025-11-03 17:16:20] INFO: Starting transformation of 18 rows
+[2025-11-03 17:16:20] INFO: Step 1: Standardizing column names...
+[2025-11-03 17:16:20] INFO: Standardizing column names...
+[2025-11-03 17:16:20] INFO:   - Mapping 'Customer ID' → 'customer_id'
+[2025-11-03 17:16:20] INFO:   - Mapping 'Cust_ID' → 'customer_id'
+[2025-11-03 17:16:20] INFO:   - Mapping 'Transaction Date' → 'transaction_date'
+[2025-11-03 17:16:20] INFO:   - Mapping 'Date' → 'transaction_date'
+[2025-11-03 17:16:20] INFO:   - Mapping 'Sale_Amt' → 'sales_amount'
+[2025-11-03 17:16:20] INFO:   - Mapping 'SalesAmount' → 'sales_amount'
+[2025-11-03 17:16:20] INFO:   - Mapping 'Product Category' → 'product_category'
+[2025-11-03 17:16:20] INFO: Step 2: Cleaning text data...
+[2025-11-03 17:16:20] INFO: Cleaned City column
+[2025-11-03 17:16:20] INFO: Cleaned product_category column
+[2025-11-03 17:16:20] INFO: Step 3: Handling missing values...
+[2025-11-03 17:16:20] INFO: Handling missing values...
+[2025-11-03 17:16:20] INFO: Filled 2 missing sales amounts with 0
+[2025-11-03 17:16:20] INFO: Step 4: Standardizing dates...
+[2025-11-03 17:16:20] INFO: Standardizing dates...
+[2025-11-03 17:16:20] INFO: Found 1 invalid dates
+[2025-11-03 17:16:20] INFO: Step 5: Removing duplicates...
+[2025-11-03 17:16:20] INFO: Removed 2 duplicate rows
+[2025-11-03 17:16:20] INFO: Transformation complete: 18 → 16 rows
+[2025-11-03 17:16:20] INFO: PHASE 3: LOADING
+[2025-11-03 17:16:20] INFO: Successfully saved data to: C:\Users\charlie\Desktop\jupyter\dataProjects\automated_etl_pipeline\output_data\cleaned_sales_data.csv
+[2025-11-03 17:16:20] INFO: Summary: 16 rows, 6 columns
+[2025-11-03 17:16:20] INFO: Total Sales: $3,067.34
+[2025-11-03 17:16:20] INFO: Unique Customers: 16
+[2025-11-03 17:16:20] INFO: === Main ETL Pipeline COMPLETED SUCCESSFULLY ===
+[2025-11-03 17:27:09] INFO: Creating sample data files with intentional inconsistencies...
+[2025-11-03 17:27:09] INFO: Created input_data\Week1_Sales.csv with 9 rows
+[2025-11-03 17:27:09] INFO:   - Issues: Different column names, MM/DD/YY dates, inconsistent city names, missing values, duplicates
+[2025-11-03 17:27:09] INFO: Created input_data\Week2_Sales.csv with 9 rows
+[2025-11-03 17:27:09] INFO:   - Issues: Different column names, YYYY-MM-DD dates, inconsistent city names, extra 'Region' column, duplicates
+[2025-11-03 17:27:11] INFO: Created input_data\Week3_Report.csv with 8 rows
+[2025-11-03 17:27:11] INFO:   - Issues: Different column order, invalid dates, string percentages, inconsistent city names
+[2025-11-03 17:27:11] ERROR: Error in create_sample_data: No module named 'openpyxl'
+[2025-11-03 17:30:26] INFO: Creating sample data files with intentional inconsistencies...
+[2025-11-03 17:30:26] INFO: Created input_data\Week1_Sales.csv with 9 rows
+[2025-11-03 17:30:26] INFO:   - Issues: Different column names, MM/DD/YY dates, inconsistent city names, missing values, duplicates
+[2025-11-03 17:30:26] INFO: Created input_data\Week2_Sales.csv with 9 rows
+[2025-11-03 17:30:26] INFO:   - Issues: Different column names, YYYY-MM-DD dates, inconsistent city names, extra 'Region' column, duplicates
+[2025-11-03 17:30:26] INFO: Created input_data\Week3_Report.csv with 8 rows
+[2025-11-03 17:30:26] INFO:   - Issues: Different column order, invalid dates, string percentages, inconsistent city names
+[2025-11-03 17:30:29] INFO: Created input_data\Monthly_Summary.xlsx with 4 rows
+[2025-11-03 17:30:29] INFO:   - Issues: Excel format, lowercase column, inconsistent city names, extra columns
+[2025-11-03 17:30:29] INFO: 
+[2025-11-03 17:30:29] INFO: ============================================================
+[2025-11-03 17:30:29] INFO: SAMPLE DATA CREATION COMPLETE!
+[2025-11-03 17:30:29] INFO: ============================================================
+[2025-11-03 17:30:29] INFO: Total files created: 4
+[2025-11-03 17:30:29] INFO: Total test records: 30
+[2025-11-03 17:30:29] INFO: 
+[2025-11-03 17:30:29] INFO: INTENTIONAL DATA QUALITY ISSUES INCLUDED:
+[2025-11-03 17:30:29] INFO: ✅ Column name inconsistencies (Customer ID vs Cust_ID)
+[2025-11-03 17:30:29] INFO: ✅ Date format variations (MM/DD/YY vs YYYY-MM-DD)
+[2025-11-03 17:30:29] INFO: ✅ Text data inconsistencies (mixed case cities)
+[2025-11-03 17:30:29] INFO: ✅ Missing values (empty sales amounts and cities)
+[2025-11-03 17:30:29] INFO: ✅ Duplicate records (exact duplicate rows)
+[2025-11-03 17:30:29] INFO: ✅ Invalid dates (02/30/23, 13/45/23)
+[2025-11-03 17:30:29] INFO: ✅ Different file formats (CSV and Excel)
+[2025-11-03 17:30:29] INFO: ✅ Extra columns in some files (Region, Discount, Status)
+[2025-11-03 17:30:29] INFO: ✅ Different column order across files
+[2025-11-03 17:30:29] INFO: ✅ Mixed data types (string percentages)
+[2025-11-03 17:30:29] INFO: 
+[2025-11-03 17:30:29] INFO: These issues will be cleaned by the ETL pipeline:
+[2025-11-03 17:30:29] INFO:   - Standardized column names
+[2025-11-03 17:30:29] INFO:   - Consistent date formats
+[2025-11-03 17:30:29] INFO:   - Proper text capitalization
+[2025-11-03 17:30:29] INFO:   - Missing value handling
+[2025-11-03 17:30:29] INFO:   - Duplicate removal
+[2025-11-03 17:30:29] INFO:   - Invalid data flagging
+[2025-11-03 17:30:29] INFO: 
+[2025-11-03 17:30:29] INFO: Ready to test the ETL pipeline! Run: python run_pipeline.py
+[2025-11-03 17:30:29] INFO: ============================================================
+[2025-11-03 17:31:13] INFO: === STARTING Main ETL Pipeline ===
+[2025-11-03 17:31:13] INFO: PHASE 1: EXTRACTION
+[2025-11-03 17:31:13] INFO: Searching for data files...
+[2025-11-03 17:31:13] INFO: Found 4 data file(s)
+[2025-11-03 17:31:14] INFO: Successfully read Excel: Monthly_Summary.xlsx - 4 rows
+[2025-11-03 17:31:14] INFO: Successfully read CSV: Week1_Sales.csv - 9 rows
+[2025-11-03 17:31:14] INFO: Successfully read CSV: Week2_Sales.csv - 9 rows
+[2025-11-03 17:31:14] INFO: Successfully read CSV: Week3_Report.csv - 8 rows
+[2025-11-03 17:31:14] INFO: Extraction complete: Combined 4 files into 30 rows
+[2025-11-03 17:31:14] INFO: PHASE 2: TRANSFORMATION
+[2025-11-03 17:31:14] INFO: Starting transformation of 30 rows
+[2025-11-03 17:31:14] INFO: Step 1: Standardizing column names...
+[2025-11-03 17:31:14] INFO: Standardizing column names...
+[2025-11-03 17:31:14] INFO:   - Mapping 'Customer ID' → 'customer_id'
+[2025-11-03 17:31:14] INFO:   - Mapping 'Cust_ID' → 'customer_id'
+[2025-11-03 17:31:14] INFO:   - Mapping 'Transaction Date' → 'transaction_date'
+[2025-11-03 17:31:14] INFO:   - Mapping 'Date' → 'transaction_date'
+[2025-11-03 17:31:14] INFO:   - Mapping 'Sale_Amt' → 'sales_amount'
+[2025-11-03 17:31:14] INFO:   - Mapping 'SalesAmount' → 'sales_amount'
+[2025-11-03 17:31:14] INFO: Step 2: Cleaning text data...
+[2025-11-03 17:31:14] INFO: Cleaned City column
+[2025-11-03 17:31:14] INFO: Cleaned product_category column
+[2025-11-03 17:31:14] INFO: Step 3: Handling missing values...
+[2025-11-03 17:31:14] INFO: Handling missing values...
+[2025-11-03 17:31:14] INFO: Filled 3 missing sales amounts with 0
+[2025-11-03 17:31:14] INFO: Step 4: Standardizing dates...
+[2025-11-03 17:31:14] INFO: Standardizing dates...
+[2025-11-03 17:31:14] INFO: Found 17 invalid dates
+[2025-11-03 17:31:14] INFO: Step 5: Removing duplicates...
+[2025-11-03 17:31:14] INFO: Removed 2 duplicate rows
+[2025-11-03 17:31:14] INFO: Transformation complete: 30 → 28 rows
+[2025-11-03 17:31:14] INFO: PHASE 3: LOADING
+[2025-11-03 17:31:14] INFO: Successfully saved data to: C:\Users\charlie\Desktop\jupyter\dataProjects\automated_etl_pipeline\output_data\cleaned_sales_data.csv
+[2025-11-03 17:31:14] INFO: Summary: 28 rows, 8 columns
+[2025-11-03 17:31:14] INFO: Total Sales: $5,374.21
+[2025-11-03 17:31:14] INFO: Unique Customers: 28
+[2025-11-03 17:31:14] INFO: === Main ETL Pipeline COMPLETED SUCCESSFULLY ===

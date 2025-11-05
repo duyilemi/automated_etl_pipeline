@@ -1,0 +1,29 @@
+customer_id,transaction_date,sales_amount,product_category,City,Region,Status,Discount
+CUST025,2023-02-07,320.75,Electronics,Austin,South,Completed,
+CUST026,2023-02-08,145.5,Clothing,Austin,South,Pending,
+CUST027,2023-02-09,278.25,Home Goods,Portland,West,Completed,
+CUST028,2023-02-10,89.99,Clothing,Portland,West,Refunded,
+CUST001,,250.5,Nan,New York,,,
+CUST002,,150.0,Nan,Los Angeles,,,
+CUST003,,0.0,Nan,Chicago,,,
+CUST004,,75.25,Nan,New York,,,
+CUST005,,420.75,Nan,Chicago,,,
+CUST006,,89.99,Nan,Nan,,,
+CUST007,,199.99,Nan,Boston,,,
+CUST008,,320.0,Nan,San Francisco,,,
+CUST009,2023-01-22,175.5,Nan,New York,North,,
+CUST010,2023-01-23,225.0,Nan,Los Angeles,West,,
+CUST011,2023-01-24,95.75,Nan,Chicago,Midwest,,
+CUST012,2023-01-25,550.25,Nan,New York,North,,
+CUST013,2023-01-26,0.0,Nan,Chicago,Midwest,,
+CUST014,2023-01-27,125.99,Nan,Miami,South,,
+CUST015,2023-01-28,299.49,Nan,San Francisco,West,,
+CUST016,2023-01-29,88.88,Nan,Seattle,West,,
+CUST017,,445.0,Nan,Denver,,,10%
+CUST018,,67.5,Nan,Denver,,,5%
+CUST019,,234.75,Nan,Phoenix,,,15%
+CUST020,,189.99,Nan,Phoenix,,,0%
+CUST021,,0.0,Nan,Denver,,,20%
+CUST022,,156.25,Nan,Las Vegas,,,10%
+CUST023,,278.9,Nan,Las Vegas,,,5%
+CUST024,,99.99,Nan,Salt Lake City,,,25%

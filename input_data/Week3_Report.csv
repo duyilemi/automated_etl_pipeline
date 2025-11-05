@@ -1,0 +1,9 @@
+Customer ID,Sale_Amt,Transaction Date,City,Product Category,Discount
+CUST017,445.0,01/30/23,denver,Electronics,10%
+CUST018,67.5,01/31/23,Denver,Clothing,5%
+CUST019,234.75,02/01/23,Phoenix,Home Goods,15%
+CUST020,189.99,02/02/23,phoenix,Electronics,0%
+CUST021,,02/03/23,DENVER,Clothing,20%
+CUST022,156.25,02/04/23,las vegas,Home Goods,10%
+CUST023,278.9,13/45/23,Las Vegas,Electronics,5%
+CUST024,99.99,02/06/23,salt lake city,Clothing,25%

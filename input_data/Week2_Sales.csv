@@ -1,0 +1,10 @@
+Cust_ID,Date,SalesAmount,City,Product Category,Region
+CUST009,2023-01-22,175.5,new york,Electronics,North
+CUST010,2023-01-23,225.0,LOS ANGELES,Clothing,West
+CUST011,2023-01-24,95.75,chicago,Home Goods,Midwest
+CUST012,2023-01-25,550.25,New York,Electronics,North
+CUST013,2023-01-26,,Chicago,Electronics,Midwest
+CUST009,2023-01-22,175.5,new york,Electronics,North
+CUST014,2023-01-27,125.99,miami,Clothing,South
+CUST015,2023-01-28,299.49,SAN FRANCISCO,Electronics,West
+CUST016,2023-01-29,88.88,seattle,Home Goods,West
